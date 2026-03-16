@@ -74,6 +74,17 @@
 
 [Jan 2026]: v0.2.0 -- Ray batch execution, LangGraph checkpoint integration, content-addressable file tracking, workspace isolation, and batch rollback/fork coordination.
 
+## Acknowledgements
+
+This project includes evaluation and design work informed in part by
+[Pathway](https://github.com/pathwaycom/pathway), a live data processing framework for
+streaming, incremental computation, and RAG pipelines.
+
+Pathway was used here as a public reference for analyzing realtime monitoring,
+incremental update semantics, RAG retrieval patterns, and HTTP/OpenAPI exposure.
+Any Pathway-originated code or examples should remain subject to Pathway's own license
+terms.
+
 ## Installation
 
 ### Using uv (Recommended)
